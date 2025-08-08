@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo Web Espacial - CTP de Aserrí</title>
+    <link rel="stylesheet" href="/css.css">
+</head>
+<body>
+    <!-- Fondo estrellado -->
+    <canvas id="starfield"></canvas>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">🚀</div>
+        <h1 class="glow">¡Explora el universo del Desarrollo Web!</h1>
+        <p class="subtitulo">Feria de Especialidades Técnicas 2025</p>
+        <div class="header-buttons">
+            <button class="btn-space" id="btnInfoTecnica">
+                <span class="space-icon">🔧</span>Ver diseño técnico
+            </button>
+            <button class="btn-space" onclick="mostrarDisenoUI()">
+                <span class="space-icon">🎨</span>¿Cómo fue diseñada esta interfaz?
+            </button>
+            <button class="btn-space" onclick="mostrarFlujoProceso()">
+                <span class="space-icon">📊</span>Ver flujo de proceso
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección de tecnologías -->
+        <section class="galaxia">
+            <h2><span class="space-icon">🌟</span>¿Qué aprenderás en nuestra especialidad?</h2>
+            <div class="contenedor-cards">
+                <div class="card tooltip" title="Componente estructural HTML">
+                    <h3><span class="space-icon">🏗️</span>HTML5</h3>
+                    <p>Construye la estructura de páginas web como los cimientos de una estación espacial.</p>
+                    <span class="tooltip-text">
+                        <strong>Componente estructural:</strong> HTML define la estructura y arquitectura de la interfaz, como los planos de una nave espacial.
+                    </span>
+                </div>
+                
+                <div class="card tooltip">
+                    <h3><span class="space-icon">🎨</span>CSS3</h3>
+                    <p>Estiliza con efectos visuales sorprendentes y diseños galácticos.</p>
+                    <span class="tooltip-text">
+                        <strong>Componente de presentación:</strong> CSS controla la apariencia visual, colores y animaciones de la interfaz.
+                    </span>
+                </div>
+                
+                <div class="card tooltip">
+                    <h3><span class="space-icon">⚡</span>JavaScript 
+                        <span class="tooltip-icon">ℹ️</span>
+                    </h3>
+                    <p>Agrega interacción y dinamismo galáctico a tus proyectos.</p>
+                    <span class="tooltip-text">
+                        <strong>Lenguaje de comportamiento:</strong> JavaScript añade interactividad, lógica y funcionalidad dinámica a las páginas web.
+                    </span>
+                </div>
+                
+                <div class="card tooltip">
+                    <h3><span class="space-icon">🐍</span>Python</h3>
+                    <p>Potencia el backend con algoritmos inteligentes y análisis de datos.</p>
+                    <span class="tooltip-text">
+                        <strong>Lenguaje de servidor:</strong> Python maneja la lógica del servidor, bases de datos y procesamiento de información.
+                    </span>
+                </div>
+                
+                <div class="card tooltip">
+                    <h3><span class="space-icon">📱</span>Diseño Responsivo</h3>
+                    <p>Adapta tus sitios a cualquier planeta... o dispositivo.</p>
+                    <span class="tooltip-text">
+                        <strong>Principio de adaptabilidad:</strong> Garantiza que la interfaz funcione perfectamente en todos los dispositivos y tamaños de pantalla.
+                    </span>
+                </div>
+                
+                <div class="card tooltip">
+                    <h3><span class="space-icon">🔗</span>APIs & Servicios</h3>
+                    <p>Conecta sistemas y servicios a través del ciberespacio.</p>
+                    <span class="tooltip-text">
+                        <strong>Integración de sistemas:</strong> APIs permiten comunicación entre diferentes servicios y aplicaciones web.
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nueva sección de tarjetas de presentación -->
+        <section>
+            <h2><span class="space-icon">👥</span>Conoce a nuestro Equipo Espacial</h2>
+            <div class="presentation-cards">
+                <div class="presentation-card">
+                    <div class="card-image">
+                        <!-- Aquí puedes agregar una imagen: <img src="ruta-a-imagen.jpg" alt="Foto"> -->
+                        👩‍💻
+                    </div>
+                    <h3>Prof. Emilia Vega Díaz</h3>
+                    <div class="role">Desarrolladora Full Stack</div>
+                    <div class="description">
+                        Especialista en desarrollo web con 15+ años de experiencia. 
+                        Apasionado por crear experiencias digitales increíbles y enseñar 
+                        las últimas tecnologías a nuevos talentos.
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">💼</a>
+                        <a href="#" class="social-link">🐙</a>
+                        <a href="#" class="social-link">📧</a>
+                    </div>
+                </div>
+
+                <div class="presentation-card">
+                    <div class="card-image">
+                        <!-- Aquí puedes agregar una imagen: <img src="ruta-a-imagen.jpg" alt="Foto"> -->
+                        👩‍🎨
+                    </div>
+                    <h3>Prof. Odette Salas Lopez</h3>
+                    <div class="role">Diseñadora</div>
+                    <div class="description">
+                        Creativa digital con enfoque en experiencia de usuario. 
+                        Transforma ideas complejas en interfaces intuitivas y 
+                        visualmente impactantes que conectan con los usuarios.
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">🎨</a>
+                        <a href="#" class="social-link">📱</a>
+                        <a href="#" class="social-link">📧</a>
+                    </div>
+                </div>
+
+                <div class="presentation-card">
+                    <div class="card-image">
+                        <!-- Aquí puedes agregar una imagen: <img src="ruta-a-imagen.jpg" alt="Foto"> -->
+                        👨‍🏫
+                    </div>
+                    <h3>Prof. Luis Hidalgo</h3>
+                    <div class="role">Ing. Ciberseguridad</div>
+                    <div class="description">
+                        Educador con 10+ años formando desarrolladores. 
+                        Combina teoría sólida con práctica real, preparando 
+                        estudiantes para los desafíos del mundo digital actual.
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">🎓</a>
+                        <a href="#" class="social-link">📚</a>
+                        <a href="#" class="social-link">📧</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de juegos -->
+        <section class="game-section">
+            <h2><span class="space-icon">🎮</span>Recolecta los Códigos Perdidos y Atrapa las Estrellas del Conocimiento</h2>
+            <p>Mueve tu nave espacial y atrapa solo los fragmentos correctos de código web, mientras capturas las estrellas del conocimiento para aumentar tu puntuación.</p>
+            
+            <div class="controls">
+                <button class="game-btn" id="startCodeGame">
+                    <span class="space-icon">🚀</span>Iniciar Juego de Códigos
+                </button>
+                <button class="game-btn" id="stopCodeGame">
+                    <span class="space-icon">⏹️</span>Detener Juego
+                </button>
+                <button class="game-btn" id="exitCodeGame">
+                    <span class="space-icon">🚪</span>Salir del Juego
+                </button>
+            </div>
+            
+            <canvas id="gameCanvas" width="500" height="400"></canvas>
+            
+            <div class="controls">
+                <button class="game-btn" id="startStarGame">
+                    <span class="space-icon">⭐</span>Iniciar MiniJuego de Estrellas
+                </button>
+                <button class="game-btn" id="stopStarGame">
+                    <span class="space-icon">⏸️</span>Detener MiniJuego
+                </button>
+                <button class="game-btn" id="exitStarGame">
+                    <span class="space-icon">❌</span>Salir MiniJuego
+                </button>
+            </div>
+            
+            <div class="juego-area" id="juegoArea">
+                <div class="estrella" id="estrella"></div>
+            </div>
+            <p id="puntuacion">Puntos: 0</p>
+            
+            <audio id="collectSound" preload="auto">
+                <source src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2/LDciUFLIHO8tiJNwgZaLvt559NEAxQp+PwtmMcBjiR1/LMeSwFJHfH8N2QQAoUXrTp66hVFApGn+DyvmEcBjmS1/LNeSsEJHfH8N6QQgkUXrTp66hVFApGn+DyvmQcBjiS2OOZJ">
+            </audio>
+        </section>
+
+        <!-- Sección de patrones -->
+        <section class="patrones">
+            <h2><span class="space-icon">🔄</span>Diseño con Patrones Espaciales</h2>
+            <p>En esta galaxia digital, implementamos soluciones reutilizables llamadas <strong>patrones de diseño</strong>:</p>
+            <ul>
+                <li>
+                    <strong>🛠️ Creacional:</strong> Creamos elementos dinámicamente como estrellas, fragmentos de código y efectos visuales en tiempo real.
+                </li>
+                <li>
+                    <strong>🏗️ Estructural:</strong> Las tarjetas de tecnologías comparten una estructura común y reutilizable, aplicando el patrón Composite.
+                </li>
+                <li>
+                    <strong>⚡ Conductual:</strong> El sistema de juegos responde a eventos del usuario en tiempo real usando el patrón Observer.
+                </li>
+                <li>
+                    <strong>🎯 Singleton:</strong> El controlador principal del juego mantiene un estado único y global.
+                </li>
+            </ul>
+            <p>Esto nos permite <strong>ahorrar tiempo de desarrollo</strong>, mantener código limpio y escalable, y ¡reutilizar componentes en todo el universo digital!</p>
+        </section>
+
+        <!-- Sección de proyectos -->
+        <section class="galeria">
+            <h2><span class="space-icon">🚀</span>Proyectos Espaciales</h2>
+            <div class="contenedor-proyectos">
+                <div class="proyecto tooltip">
+                    <div class="proyecto-placeholder"></div>
+                    <!-- Para usar imagen real: <img src="ruta-imagen.jpg" alt="Landing Nave Espacial"> -->
+                     <img src=Captura de pantalla 2025-08-08 110049.png"" alt="Consorcio">
+                    <h3>Consorcio</h3>
+                    <p>Sitio web moderno con animaciones CSS.</p>
+                    <span class="tooltip-text">
+                        <strong>Tecnologías:</strong> HTML5, CSS3, JavaScript avanzado con animaciones GSAP y efectos 3D.
+                    </span>
+                </div>
+                
+                <div class="proyecto tooltip">
+                    <div class="proyecto-placeholder"></div>
+                    
+                     <img src="cine.png" alt="cine">
+                    <h3>Cinepolito</h3>
+                    <p>Plataforma de contenido con gestión dinámica y CMS personalizado.</p>
+                    <span class="tooltip-text">
+                        <strong>Tecnologías:</strong> HTML5, CSS3, JavaScript, Python Django, base de datos PostgreSQL.
+                    </span>
+                </div>
+                
+                <div class="proyecto tooltip">
+                    <div class="proyecto-placeholder"></div>
+                    
+                     <img src="tdp.png" alt="tdp">
+                    <h3>Tarjeta de Presentación</h3>
+                    <p>Tarjeta de presentación ideal para proyectos en conjunto y potafolios.</p>
+                    <span class="tooltip-text">
+                        <strong>Tecnologías:</strong> Html y CSS
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nueva sección del código QR como tarjeta -->
+        <section>
+            <h2><span class="space-icon">📱</span>Conecta con Nosotros</h2>
+            <div class="qr-card">
+                <div class="qr-image">
+                    <!-- Aquí puedes agregar la imagen del QR: <img src="ruta-qr-code.png" alt="Código QR"> -->
+                    <img src="qrcode_ctpdeaserridiurno.com.png" alt="Código QR">
+                </div>
+                <h3>Escanea para más información</h3>
+                <p>Accede a recursos adicionales, portafolio completo y formas de contacto directo con nuestro equipo de desarrollo.</p>
+                <div style="margin-top: 1rem; color: #00c8ff; font-weight: bold;">
+                    🌐 Sitio web • 📧 Email • 💼 Portfolio
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p><span class="space-icon">🎓</span>CTP de Aserrí - Especialidad Desarrollo Web</p>
+        <p>Explorando el futuro digital desde Costa Rica 🇨🇷</p>
+    </footer>
+
+    <!-- Modales -->
+    <div id="modalInfo" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar">&times;</span>
+            <h2><span class="space-icon">🔧</span>Diseño Técnico del Sitio</h2>
+            <ul>
+                <li><strong>🏗️ Estructura (HTML):</strong> Secciones semánticas, tarjetas componentizadas, header responsivo y footer informativo.</li>
+                <li><strong>🎨 Estilo (CSS):</strong> Gradientes espaciales, animaciones fluidas, diseño responsivo y efectos visuales avanzados.</li>
+                <li><strong>⚡ Interacción (JavaScript):</strong> Juegos interactivos, efectos dinámicos, manipulación del DOM y eventos de usuario.</li>
+                <li><strong>🐍 Backend (Python):</strong> Lógica del servidor, procesamiento de datos y APIs para funcionalidades avanzadas.</li>
+                <li><strong>🎵 Multimedia:</strong> Efectos de sonido, animaciones canvas y elementos multimedia integrados.</li>
+                <li><strong>🔄 Componentes reutilizables:</strong> Tarjetas modulares, controles de juego y patrones de diseño consistentes.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modalDisenoUI" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarDisenoUI()">&times;</span>
+            <h2><span class="space-icon">🎨</span>Etapas del Diseño de Interfaz</h2>
+            <ul>
+                <li><strong>1. 👥 Análisis del usuario:</strong> Estudiantes, padres y comunidad educativa interesados en desarrollo web.</li>
+                <li><strong>2. 📋 Modelado de tareas:</strong> Explorar tecnologías, jugar, aprender y descubrir proyectos.</li>
+                <li><strong>3. 🏗️ Estructura visual:</strong> Layout progresivo - bienvenida → exploración → juegos → proyectos.</li>
+                <li><strong>4. 🖊️ Prototipado:</strong> Bocetos digitales y wireframes antes de la implementación final.</li>
+                <li><strong>5. 💻 Implementación:</strong> Desarrollo con HTML5, CSS3, JavaScript y Python.</li>
+                <li><strong>6. 🧪 Pruebas de usabilidad:</strong> Verificación de claridad, accesibilidad y experiencia de usuario.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="modalFlujo" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarFlujoProceso()">&times;</span>
+            <h2><span class="space-icon">📊</span>Flujo del Proceso de Aprendizaje</h2>
+            <div style="text-align: left; max-width: 500px; margin: 0 auto;">
+                <div style="padding: 1rem; margin: 1rem 0; background: rgba(0,200,255,0.1); border-radius: 10px; border-left: 4px solid #00c8ff;">
+                    <strong>🚀 1. Bienvenida Espacial</strong><br>
+                    Presentación de la especialidad y objetivos de aprendizaje
+                </div>
+                <div style="text-align: center; font-size: 2rem; color: #00c8ff;">↓</div>
+                <div style="padding: 1rem; margin: 1rem 0; background: rgba(138,43,226,0.1); border-radius: 10px; border-left: 4px solid #8a2be2;">
+                    <strong>🌟 2. Exploración de Tecnologías</strong><br>
+                    Descubrimiento interactivo de HTML, CSS, JavaScript y Python
+                </div>
+                <div style="text-align: center; font-size: 2rem; color: #8a2be2;">↓</div>
+                <div style="padding: 1rem; margin: 1rem 0; background: rgba(255,255,0,0.1); border-radius: 10px; border-left: 4px solid #ffff00;">
+                    <strong>🎮 3. Experiencia Interactiva</strong><br>
+                    Juegos educativos para practicar conceptos de programación
+                </div>
+                <div style="text-align: center; font-size: 2rem; color: #ffff00;">↓</div>
+                <div style="padding: 1rem; margin: 1rem 0; background: rgba(255,107,107,0.1); border-radius: 10px; border-left: 4px solid #ff6b6b;">
+                    <strong>🚀 4. Proyectos Reales</strong><br>
+                    Showcase de trabajos estudiantiles y oportunidades futuras
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+<script src="/js.js" defer></script>
